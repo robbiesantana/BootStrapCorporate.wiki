@@ -1,1 +1,5 @@
-Welcome to the BootStrapCorporate wiki!
+![](https://www.frontendbootcampdemo.com/img/showcase.svg)
+
+***
+
+### Welcome To my website!
